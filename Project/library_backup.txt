@@ -1,0 +1,6 @@
+Member: SHUKLA, Borrowed: []
+Book: XYZ, Author: PQR, Copies: 1, Borrowed: 0
+Member: XYZ, Borrowed: []
+Book: UVW, Author: MNO, Copies: 1, Borrowed: 0
+Member: N, Borrowed: []
+Book: ijk, Author: lmn, Copies: 1, Borrowed: 0

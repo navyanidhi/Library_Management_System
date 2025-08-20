@@ -1,0 +1,22 @@
+{% extends "layout.html" %}
+{% block content %}
+  <h3>Search by Author</h3>
+  <form method="post" class="mb-3">
+    <div class="input-group">
+      <input name="author" class="form-control" placeholder="Author name" required>
+      <button class="btn btn-primary" type="submit">Search</button>
+    </div>
+  </form>
+
+  {% if results is not none %}
+    {% if results %}
+      <ul class="list-group">
+        {% for r in results %}
+          <li class="list-group-item">{{ r }}</li>
+        {% endfor %}
+      </ul>
+    {% else %}
+      <div class="alert alert-warning">No books found for that author.</div>
+    {% endif %}
+  {% endif %}
+{% endblock %}

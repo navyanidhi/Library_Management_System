@@ -1,0 +1,15 @@
+{% extends "layout.html" %}
+{% block content %}
+  <h3>Load Backup</h3>
+  <form method="post" class="mb-3">
+    <div class="input-group">
+      <input name="filename" class="form-control" placeholder="library_backup.txt">
+      <button class="btn btn-primary" type="submit">Load</button>
+    </div>
+  </form>
+
+  {% if contents %}
+    <h5>Contents:</h5>
+    <pre>{{ contents }}</pre>
+  {% endif %}
+{% endblock %}

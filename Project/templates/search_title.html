@@ -1,0 +1,18 @@
+{% extends "layout.html" %}
+{% block content %}
+  <h3>Search by Title</h3>
+  <form method="post" class="mb-3">
+    <div class="input-group">
+      <input name="title" class="form-control" placeholder="Exact title" required>
+      <button class="btn btn-primary" type="submit">Search</button>
+    </div>
+  </form>
+
+  {% if result is not none %}
+    {% if result %}
+      <div class="alert alert-success">{{ result }}</div>
+    {% else %}
+      <div class="alert alert-warning">Book not found.</div>
+    {% endif %}
+  {% endif %}
+{% endblock %}

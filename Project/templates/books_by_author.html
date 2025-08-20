@@ -1,0 +1,13 @@
+{% extends "layout.html" %}
+{% block content %}
+  <h3>Books (by author)</h3>
+  {% if books %}
+    <ul class="list-group">
+      {% for b in books %}
+        <li class="list-group-item">{{ b }}</li>
+      {% endfor %}
+    </ul>
+  {% else %}
+    <div class="alert alert-info">No books available.</div>
+  {% endif %}
+{% endblock %}
